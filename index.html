@@ -1,0 +1,49 @@
+<!--<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>ATS Resume Analyzer</h2>
+    
+
+    <label>Upload CV (PDF/DOCX)</label>
+    <input id="cvFile" type="file" accept=".pdf,.docx" />
+
+    <label>Paste Job Description</label>
+    <textarea id="jdText" rows="6" placeholder="Paste JD here..."></textarea>
+
+    <button id="analyzeBtn">Analyze</button>
+
+    
+    <script src="script.js"></script>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CV Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>CV Analyzer</h2>
+
+  <label>CV Text:</label>
+  <textarea id="cv"></textarea>
+
+  <label>Job Description:</label>
+  <textarea id="jd"></textarea>
+
+  <button onclick="analyze()">Analyze</button>
+
+  <div id="result" class="result-box"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Resume Job Matcher",
+  "version": "1.0",
+  "description": "AI based resume and job matching",
+  "action": {
+    "default_popup": "index.html"
+  }
+}
